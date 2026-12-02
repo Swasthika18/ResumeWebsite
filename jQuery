@@ -1,0 +1,16 @@
+
+// jQuery effect
+$(document).ready(function() {
+
+    $("#welcome").click(function() {
+        $("#message").slideToggle();
+    });
+
+});
+<button id="welcome">
+    Show / Hide Message
+</button>
+
+<p id="message">
+    Thank you for visiting my personal website!
+</p>
